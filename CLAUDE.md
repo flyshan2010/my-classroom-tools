@@ -11,7 +11,7 @@
 ## 工作桌 + 三個家
 - 📋 GDrive 工作桌：`~/Library/CloudStorage/GoogleDrive-flyshan2010@gmail.com/我的雲端硬碟/my-classroom-tools/`（自動跨電腦同步）
 - 🐙 GitHub repo：`flyshan2010/my-classroom-tools`（公開，網頁的家）
-- 📘 Obsidian 駕駛艙：`~/Documents/secondbrain/my-classroom-tools/工作筆記.md`（想法的家）
+- 📘 Obsidian 駕駛艙：`~/Library/CloudStorage/GoogleDrive-flyshan2010@gmail.com/我的雲端硬碟/secondbrain/my-classroom-tools/工作筆記.md`（想法的家）
 - 🔥 Firebase 專案：`my-teaching-34cc5`（資料的家）
 
 ## 工具清單
